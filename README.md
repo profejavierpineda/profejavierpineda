@@ -1,4 +1,4 @@
-# 👋 Hola, soy [Tu Nombre]
+# 👋 Hola, soy Javier Pineda
 
 💻 Estudiante de **Programación Web con Inteligencia Artificial Aplicada**.
 
